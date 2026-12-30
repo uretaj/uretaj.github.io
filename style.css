@@ -90,3 +90,12 @@ h3{font-size:17px;letter-spacing:-.015em;line-height:1.35;margin-bottom:5px}
 .portrait-links a:hover{text-decoration:underline}
 .portrait-links a[hidden]{display:none}
 @media(max-width:650px){.identity{width:max-content;max-width:100%}.portrait{margin-inline:auto}.portrait-links{margin-top:10px}}
+
+/* Compact profile icons */
+.portrait-links{gap:8px;align-items:center}
+.portrait-links .profile-icon{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:6px;color:var(--accent-dark);text-decoration:none;transition:color .15s,background-color .15s}
+.profile-icon svg{width:23px;height:23px;display:block}
+.portrait-links .profile-icon:hover{background:var(--wash);color:var(--accent)}
+.portrait-links .profile-icon[aria-disabled="true"]{opacity:.42;cursor:default}
+.portrait-links .profile-icon[aria-disabled="true"]:hover{background:transparent;color:var(--accent-dark)}
+@media(prefers-reduced-motion:reduce){.portrait-links .profile-icon{transition:none}}
