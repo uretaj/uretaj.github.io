@@ -1,2 +1,2 @@
-# Jennifer Ureta — academic homepage
+# Jennifer Ureta — website
 
